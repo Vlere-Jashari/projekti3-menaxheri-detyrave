@@ -1,0 +1,13 @@
+# Skedarët e ndërtimit
+build/
+cmake-build-*/
+*.o
+*.exe
+
+# Të dhënat e aplikacionit
+tasks.txt
+
+# IDE dhe sistemi
+.vscode/
+.idea/
+.DS_Store
