@@ -9,7 +9,7 @@ Projekti është ndërtuar nga një ekip prej **4 personash** dhe shërben si de
 | Anëtari | GitHub | Roli dhe moduli | Branch | Skedarët |
 |---|---|---|---|---|
 | Anëtari 1 | [Vlere-Jashari](https://github.com/Vlere-Jashari) | Baza e projektit: modeli `Task`, ndërtimi me CMake, pika hyrëse | `main` (commit-et fillestare të repository-t) | `.gitignore`, `include/task.hpp`, `CMakeLists.txt`, `src/main.cpp` |
-| Anëtari 2 | [urtinakrasniqi1-design](https://github.com/urtinakrasniqi1-design) | Logjika e detyrave (`TaskManager`) dhe dokumentimi | `feature/task-manager`, `docs/readme-contributing` | `include/task_manager.hpp`, `src/task_manager.cpp`, `README.md`, `CONTRIBUTING.md`, `.github/pull_request_template.md` |
+| Anëtari 2 | [urtinakrasniqi1-design](https://github.com/urtinakrasniqi1-design) | Logjika e detyrave (`TaskManager`) dhe dokumentimi | `feature/task-manager`, `docs/readme-contributing` | `include/task_manager.hpp`, `src/task_manager.cpp`, `README.md`, `CONTRIBUTING.md` |
 | Anëtari 3 | [yllzaxhinovci-lab](https://github.com/yllzaxhinovci-lab) | Ruajtja në skedar dhe menuja | `feature/storage`, `feature/menu` | `include/storage.hpp`, `src/storage.cpp`, `include/menu.hpp`, `src/menu.cpp` |
 | Anëtari 4 | [vleraferati1](https://github.com/vleraferati1) | Integrimi, testet dhe CI | `feature/integration-tests` | `src/main.cpp`, `CMakeLists.txt`, `tests/test_main.cpp`, `.github/workflows/ci.yml` |
 
