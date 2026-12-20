@@ -1,0 +1,22 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Merr kodin
+        uses: actions/checkout@v4
+
+      - name: Konfiguro projektin
+        run: cmake -S . -B build
+
+      - name: Ndërto
+        run: cmake --build build
+
+      - name: Ekzekuto testet
+        run: ctest --test-dir build --output-on-failure
