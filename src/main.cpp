@@ -14,7 +14,12 @@ int main() {
     bool running = true;
     while (running) {
         printMenu();
-        switch (readInt("Zgjedhja: ")) {
+        const int choice = readInt("Zgjedhja: ");
+        if (std::cin.fail()) {  // hyrja u mbyll (EOF): dil nga cikli dhe ruaj detyrat
+            std::cout << '\n';
+            break;
+        }
+        switch (choice) {
             case 1:
                 printTasks(manager.all());
                 break;
