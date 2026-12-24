@@ -59,3 +59,9 @@ ctest --test-dir build --output-on-failure
 ```
 
 Testet ekzekutohen automatikisht edhe në GitHub Actions për çdo push dhe pull request.
+
+## Si të kontribuoni
+
+Dega `main` ruan gjithmonë versionin që punon. Çdo ndryshim bëhet në një branch të veçantë dhe hyn në `main` vetëm përmes pull request me review nga një anëtar tjetër.
+
+Hapat e plotë, emërtimi i branches dhe formati i commits gjenden në [CONTRIBUTING.md](CONTRIBUTING.md).
