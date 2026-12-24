@@ -13,7 +13,7 @@ Projekti është ndërtuar nga një ekip prej **4 personash** dhe shërben si de
 | Anëtari 3 | [yllzaxhinovci-lab](https://github.com/yllzaxhinovci-lab) | Ruajtja në skedar dhe menuja | `feature/storage`, `feature/menu` | `include/storage.hpp`, `src/storage.cpp`, `include/menu.hpp`, `src/menu.cpp` |
 | Anëtari 4 | [vleraferati1](https://github.com/vleraferati1) | Integrimi, testet dhe CI | `feature/integration-tests` | `src/main.cpp`, `CMakeLists.txt`, `tests/test_main.cpp`, `.github/workflows/ci.yml` |
 
-Ndarja e punës është e barabartë: nga 4 commit-e për secilin anëtar.
+Secili anëtar ka kontribuar nga llogaria e vet në GitHub; historiku i plotë shihet te Commits dhe Pull requests.
 
 ## Funksionalitetet
 
