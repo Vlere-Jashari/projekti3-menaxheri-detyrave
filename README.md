@@ -13,7 +13,7 @@ Projekti është ndërtuar nga një ekip prej **4 personash** dhe shërben si de
 | Anëtari 3 | [yllzaxhinovci-lab](https://github.com/yllzaxhinovci-lab) | Ruajtja në skedar dhe menuja | `feature/storage`, `feature/menu` | `include/storage.hpp`, `src/storage.cpp`, `include/menu.hpp`, `src/menu.cpp` |
 | Anëtari 4 | [vleraferati1](https://github.com/vleraferati1) | Integrimi, testet dhe CI | `feature/integration-tests` | `src/main.cpp`, `CMakeLists.txt`, `tests/test_main.cpp`, `.github/workflows/ci.yml` |
 
-Ndarja e punës është e barabartë: nga 4 commit-e për secilin anëtar.
+Secili anëtar ka kontribuar nga llogaria e vet në GitHub; historiku i plotë shihet te Commits dhe Pull requests.
 
 ## Funksionalitetet
 
@@ -59,9 +59,3 @@ ctest --test-dir build --output-on-failure
 ```
 
 Testet ekzekutohen automatikisht edhe në GitHub Actions për çdo push dhe pull request.
-
-## Si të kontribuoni
-
-Dega `main` ruan gjithmonë versionin që punon. Çdo ndryshim bëhet në një branch të veçantë dhe hyn në `main` vetëm përmes pull request me review nga një anëtar tjetër.
-
-Hapat e plotë, emërtimi i branches dhe formati i commits gjenden në [CONTRIBUTING.md](CONTRIBUTING.md).
